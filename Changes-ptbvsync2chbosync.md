@@ -1,4 +1,4 @@
-The following is a list of modification made in the source of the _[PTBV SyncML Client](PTBV_SyncML_Client.md)_ to obtain _ChBoSync_:
+The following is a list of modification made in the source of the _[PTBV SyncML Client](PTBV_SyncML_Client)_ to obtain _ChBoSync_:
 
   * Reactivated (commented in) synchronization of notes (requires that the free app _["OI Notepad"](oi_notepad)_ is installed on the device).
 
