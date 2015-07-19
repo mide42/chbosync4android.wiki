@@ -2,13 +2,12 @@ _"OI Notepad"_ is an open source app for managing personal notes on Android devi
 
 The developers of _ChBoSync_ are _NOT_ related to the developers of _"OI Notepad"_.
 
-_"OI Notepad"_ can be installed from Google's app store at https://play.google.com/store/apps/details?id=org.openintents.notepad . The APK file of this app is also available for direct download at https://code.google.com/p/openintents/downloads/list .
+Obtaining _OI Notepad_:
 
-For more information about _"OI Notepad"_ see:
-  * http://caique.arvixe.com/~oi/notepad
+  * The app is available in Google's offical app store _"Google Play"_: https://play.google.com/store/apps/details?id=org.openintents.notepad
 
-  * http://code.google.com/p/openintents/
-
+  * You can also download the installation file (APK file) directly from the following web page: https://code.google.com/p/openintents/downloads/list
+  
 <br>
 
 The app can also be obtained via [_F-Droid_](https://f-droid.org), which is an alternative app store that offers only open source apps:<br>
@@ -23,12 +22,19 @@ _F-Droid_ has its own app store client app for the installation of apps, but you
      
 <br>
 
+For more information about _"OI Notepad"_ see:
+  * http://caique.arvixe.com/~oi/notepad
+
+  * http://code.google.com/p/openintents/
+
+<br>
+
 The data exchange between _ChBoSync_ and _OI Notepad_ is realized using a so called [_Content Provider_](http://developer.android.com/guide/topics/providers/content-providers.html). 
 
 
 ## Syncing notes with a Horde server
 
-When using a [_Horde Groupware Server_](Horde) the you can have several notebooks. 
+When using a [_Horde Groupware Server_](Horde) then you can have several notebooks. 
 If there is more than just one notebook, then _ChBoSync_ seems to sync only the _first_ notebook, whereas _"first"_ means the first notebook according to the alphabetical order (i.e. the notebook that is the upper-most one in the list of notebooks on the left side of the WebUI).
 <br>
 
