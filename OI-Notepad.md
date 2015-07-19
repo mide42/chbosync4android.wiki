@@ -11,7 +11,7 @@ For more information about _"OI Notepad"_ see:
 
 <br>
 
-The app can also be obtained via [_F-Droid_](https://f-droid.org), which is an alternative app store which offers only open source apps and has its own client app:<br>
+The app can also be obtained via [_F-Droid_](https://f-droid.org), which is an alternative app store that offers only open source apps:<br>
 
   * Webpage with appstore entry for _OI-Notepad_: https://f-droid.org/repository/browse/?fdid=org.openintents.notepad
     (download link for APK file at bottom of page)
@@ -19,13 +19,17 @@ The app can also be obtained via [_F-Droid_](https://f-droid.org), which is an a
   *  Webpage with appstore entry on https://fossdroid.com, which is an alternative web frontend for F-Droid:   
      https://fossdroid.com/a/oi-notepad.html
 
+_F-Droid_ has its own app store client app for the installation of apps, but you can also download the installation files (APK files) using the web frontend.
+     
 <br>
 
-The data exchange between _ChBoSync_ and _OI Notepad_ is realized using a so called [_Content-Provider_](http://developer.android.com/guide/topics/providers/content-providers.html).
+The data exchange between _ChBoSync_ and _OI Notepad_ is realized using a so called [_Content Provider_](http://developer.android.com/guide/topics/providers/content-providers.html). 
+
 
 ## Syncing notes with a Horde server
 
-When used together with a [_Horde Groupware Server_](Horde): You can have several notebooks. If there is more than just one notebook, then _ChBoSync_ seems to sync only the _first_ notebook, whereas _"first"_ means the first notebook according to the alphabetical order (i.e. the notebook that is the upper-most one in the list of notebooks on the left side of the WebUI).
+When using a [_Horde Groupware Server_](Horde) the you can have several notebooks. 
+If there is more than just one notebook, then _ChBoSync_ seems to sync only the _first_ notebook, whereas _"first"_ means the first notebook according to the alphabetical order (i.e. the notebook that is the upper-most one in the list of notebooks on the left side of the WebUI).
 <br>
 
 ## Encrypted notes
