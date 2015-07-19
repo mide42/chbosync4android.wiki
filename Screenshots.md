@@ -1,0 +1,15 @@
+
+On this page you'll find some screenshots showing _ChBoSync_. 
+
+## Main Screen
+
+![Screenshot of main screen](images/MainScreen.png)
+
+<br>
+
+## Settings Screen
+
+![Screenshot settings screen 1](images/SettingsTab1.png)
+
+![Screenshot settings screen 2](images/SettingsTab2.png)
+
