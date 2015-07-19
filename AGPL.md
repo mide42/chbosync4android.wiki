@@ -1,6 +1,6 @@
 This page is about the _"GNU Affero General Public License (AGPL)"_.
 
-Funambol was released under the _AGPL version 3_, and therefore also _[PTBV\_SyncML\_Client](PTBV_SyncML_Client.md)_ and _ChBoSync_ are released under this license.
+Funambol was released under the _AGPL version 3_, and therefore also _[PTBV\_SyncML\_Client](PTBV_SyncML_Client)_ and _ChBoSync_ are released under this license.
 
 
 For more information on the _AGPL_ (including the full text) see the following links:
