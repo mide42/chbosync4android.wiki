@@ -22,8 +22,7 @@ The _AGPL_ can be considered as an extension of the _"GNU Public License (GPL)"_
 
 We assume that the _AGPL_ was chosen by Funambol because the source code released by them also contains server-side components. For the case of an Android app, which runs locally on the user's device, the conventional _GPL_ should be sufficient to ensure that the source code has to be published.
 
-To comply with the _AGPL_ the source code of _ChBoSync_ is made available under the tab _"[Source](https://code.google.com/p/ChBoSync4android/source/)"_ of this project (Subversion repository containing an Eclipse project).
-
+To comply with the _AGPL_ the source code of _ChBoSync_ is made available with this GitHub project.
 
 ---
 
