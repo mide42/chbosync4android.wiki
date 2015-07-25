@@ -19,7 +19,7 @@ For the following description it is assumed that you have an installation of Ecl
 
   * Start the app in the emulator or a device connected via the _"Android Debug Bridge (ADB)"_ to your PC by opening the context menu (right button of mouse) of the node labled _"ChBoSync"_ in the _"Package Explorer"_ and choose _"Run As | Android Application"_.
 
-<br><br>
+<br>
 
 
 ## Get along in the source code
@@ -34,7 +34,7 @@ The big buttons on the app's main screen used for triggering the syncing of a pa
 
 Class _AndroidHomeScreen_ represents the main screen of the app, i.e. the screen with the big buttons for the individual _Sync Sources_. The creation of these button is done in class _UpdateAvailableSourcesUIThread_, which is an inner class of _AndroidHomeScreen_ .
 
-<br><br>
+<br>
 
 
 ## Program flow when a sync button is pressed
@@ -70,13 +70,13 @@ When the button for a particular Sync Source is pressed (e.g., for syncing notes
 
 * Method _SyncManager:sync()_ is rather long. Somewhere in this method the method _postRequest()_ of the same class in invoked.
 
-<br><br>
+<br>
 
 Hint: To navigate to the source code of any of these classes mentioned without knowing the package you can press _STRG+SHIFT+T_ for dialog _"Open Type"_ in Eclipse. In this dialog you can search for classes just by their name.
 
-<br><br>
+<br>
 
-<h1>Logging</h1>
+## Logging
 
 The app has its own logger class, namely _com.funambol.util.Log_, which has only static methods. This logger is initialized by the code in method _initLog()_ of class _AppInitializer_. Here an appender object is created that is passed to method _Log.initLog()_. Currently only an instance of class _AndroidLogAppender_ will be used as appender, because method _AppInitializer::isFileTracingAllowed()_ returns a hard-coded _false_.<br>
 
@@ -92,20 +92,19 @@ There are other classes implementing the interface _Appender_, namely _FileAppen
 
 All the classes for logging mentioned so far can be found in package _com.funambol.util_.
 
-<br><br>
+<br>
 
 
 ## Settings
 
 Management of app's setting/preferences (e.g. show button to install [_"OI Notepad"_](OI-Notepad) on main screen instead of sync button when this app is not found on the current device) is handled by class _AndroidConfiguration_ in package _de.chbosync.android.syncmlclient_. This class implements the singleton pattern and stored the settings as shared preferences file named _"fnblPref.xml"_ (full path on emulator's filesystem: _/data/data/de.chbosync.android.syncmlclient/shared_prefs/fnblPref.xml_) . The saving and loading of the settings used by the original Funambol client are handled in a superclass of this class, namely class _Configuration_ in package _com.funambol.client.configuration_.
 
-<br> <br>
+<br>
 
 Some important methods in class _AndroidAdvancedSettingsTab_ (on which the settings introduced by _ChBoSync_ were added):<br>
 * _initScreenElements()_: Setup of UI element, e.g. instances of class _TwoLinesCheckBox_ for settings concerning [_"OI Notepad"_](OI-Notepad).
 * _hasChanges()*: Determines if at least one setting was changed, so that saving is necessary.
 
-<br><br>
-
+<br>
 
 The default values for settings are defined in method _load()_ either in class _Configuration_ or in the subclass _AndroidConfiguration_.
