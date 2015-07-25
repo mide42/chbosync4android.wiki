@@ -22,6 +22,8 @@ _F-Droid_ has its own app store client app for the installation of apps, but you
      
 <br>
 
+## Further Information
+
 For more information about _"OI Notepad"_ see:
   * http://caique.arvixe.com/~oi/notepad
 
