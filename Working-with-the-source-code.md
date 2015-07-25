@@ -80,15 +80,9 @@ Hint: To navigate to the source code of any of these classes mentioned without k
 
 The app has its own logger class, namely _com.funambol.util.Log_, which has only static methods. This logger is initialized by the code in method _initLog()_ of class _AppInitializer_. Here an appender object is created that is passed to method _Log.initLog()_. Currently only an instance of class _AndroidLogAppender_ will be used as appender, because method _AppInitializer::isFileTracingAllowed()_ returns a hard-coded _false_.<br>
 
-<br>
-
 The _AndroidLogAppender_ writes the log messages to the corresponding methods of Android's standard logger (class _android.util.Log_). The tag for all these log messages is _"ChBoSync"_.
 
-<br>
-
 There are other classes implementing the interface _Appender_, namely _FileAppender_ or _ConsoleAppender_. There is also class _MultipleAppender_ for using more than just one appender at the same time.<br>
-
-<br>
 
 All the classes for logging mentioned so far can be found in package _com.funambol.util_.
 
@@ -99,12 +93,8 @@ All the classes for logging mentioned so far can be found in package _com.funamb
 
 Management of app's setting/preferences (e.g. show button to install [_"OI Notepad"_](OI-Notepad) on main screen instead of sync button when this app is not found on the current device) is handled by class _AndroidConfiguration_ in package _de.chbosync.android.syncmlclient_. This class implements the singleton pattern and stored the settings as shared preferences file named _"fnblPref.xml"_ (full path on emulator's filesystem: _/data/data/de.chbosync.android.syncmlclient/shared_prefs/fnblPref.xml_) . The saving and loading of the settings used by the original Funambol client are handled in a superclass of this class, namely class _Configuration_ in package _com.funambol.client.configuration_.
 
-<br>
-
 Some important methods in class _AndroidAdvancedSettingsTab_ (on which the settings introduced by _ChBoSync_ were added):<br>
 * _initScreenElements()_: Setup of UI element, e.g. instances of class _TwoLinesCheckBox_ for settings concerning [_"OI Notepad"_](OI-Notepad).
 * _hasChanges()*: Determines if at least one setting was changed, so that saving is necessary.
-
-<br>
 
 The default values for settings are defined in method _load()_ either in class _Configuration_ or in the subclass _AndroidConfiguration_.
