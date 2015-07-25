@@ -5,7 +5,7 @@ The source code of _ChBoSync_ is provided as Eclipse project in the GIT reposito
 For the following description it is assumed that you have an installation of Eclipse with the _"Android Developer Tools (ADT)"_, which can be obtained at the following URL: http://developer.android.com/sdk/index.html
 
 
-  * Check out the folder _"trunk/ChBoSync\_EclipseProject"_ from the SVN repository of this project (see tab _"[Source](https://code.google.com/p/chbosync4android/source/checkout)"_ of this GoogleCode project).
+  * Clone the Github repository with the following URL: https://github.com/mide42/chbosync4android.git
 
   * In Eclipse/ADT choose _"Import ..."_ in menu _"File"_.
 
@@ -95,6 +95,6 @@ Management of app's setting/preferences (e.g. show button to install [_"OI Notep
 
 Some important methods in class _AndroidAdvancedSettingsTab_ (on which the settings introduced by _ChBoSync_ were added):<br>
 * _initScreenElements()_: Setup of UI element, e.g. instances of class _TwoLinesCheckBox_ for settings concerning [_"OI Notepad"_](OI-Notepad).
-* _hasChanges()*: Determines if at least one setting was changed, so that saving is necessary.
+* _hasChanges()_: Determines if at least one setting was changed, so that saving is necessary.
 
 The default values for settings are defined in method _load()_ either in class _Configuration_ or in the subclass _AndroidConfiguration_.
