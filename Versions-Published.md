@@ -3,7 +3,7 @@ In the following table the versions of _ChBoSync_ published in Google's app stor
 | **Version** | **Date**      | **Tag in Git Repository** | **Changelog** | **VersionCode** |
 |:------------|:--------------|:--------------------------|:--------------|:----------------|
 | 1.0         | 07 Dec 2014   | [_2014-12-07\_Version\_1.0_](https://github.com/mide42/chbosync4android/releases/tag/2014-12-07_Version_1.0) | [Click here](Changes-ptbvsync2chbosync) | 2               |
-| 1.1         | 18 Apr 2015   | [_2015-04-18\_Version\_1.1_](https://github.com/mide42/chbosync4android/releases/tag/2015-04-18_Version_1.1)                        | [Click here](Changes-ChBoSync_Version_1.1) | 4               |
+| 1.1         | 18 Apr 2015   | [_2015-04-18\_Version\_1.1_](https://github.com/mide42/chbosync4android/releases/tag/2015-04-18_Version_1.1)                        | [Click here](Changes-ChBoSync-Version-1.1) | 4               |
 | 1.2         |               | To be released in 2015         | [Click here](Changes-ChBoSync-Version-1.2)  | ??              |
 | ...         |               |                           |               |
 
