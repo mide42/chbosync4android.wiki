@@ -1,5 +1,6 @@
 In the repository of this project some auxiliary
-scripts for the [_Bash Shell_](http://en.wikipedia.org/wiki/Bash_(Unix_shell)) can be found These scripts can be executed on a Linux system (they were tested with _OpenSuse 13.1_) or with [_Cygwin32_](https://www.cygwin.com) on Windows.
+scripts for the [_Bash Shell_](http://en.wikipedia.org/wiki/Bash_(Unix_shell)) can be found (see [_here_](https://github.com/mide42/chbosync4android/tree/master/BashScripts)).
+These scripts can be executed on a Linux system (they were tested with _OpenSuse 13.1_) or with [_Cygwin32_](https://www.cygwin.com) on Windows.
 
 List of scripts:
 
