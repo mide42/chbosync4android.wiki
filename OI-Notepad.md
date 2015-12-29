@@ -24,7 +24,7 @@ _F-Droid_ has its own app store client app for the installation of apps, but you
 
 ## Known Limitations
 
-Version 1.0 and 1.1 of _ChBoSync_ will *NOT* work together with version 1.5.3 of _"OI Notepad"_, which was released in November 2015. The reason for this is that as of version 1.5.3 of _"OI Notepad"_ this app's content provider is protected by a permission, which is not declared by ChBoSync so far. 
+Versions 1.0 and 1.1 of _ChBoSync_ will *NOT* work together with version 1.5.3 of _"OI Notepad"_, which was released on 6th of November 2015 in Google's official app store. The reason for this is that as of version 1.5.3 of _"OI Notepad"_ this app's content provider is protected by a permission, which is not declared by *ChBoSync* so far. 
 
 **Workaround:** Install an older version of _"OI Notepad"_ on your device, e.g. version 1.4.0.7, which can be downloaded as APK file from [this web page](https://code.google.com/p/openintents/downloads/list).
 
