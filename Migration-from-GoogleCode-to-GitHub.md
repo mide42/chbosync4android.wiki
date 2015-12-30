@@ -4,3 +4,5 @@ For the migration Google's tool [_Export to GitHub_](https://code.google.com/exp
 This tool copies the Wiki pages to a separate branch rather than to the Wiki of the new GitHub repository.
 
 The former URL at _Google Code_ was the following one: https://code.google.com/p/chbosync4android
+
+As of _Commit ID 61fc56403be2a1a453e7d112b8d6e708044b73c8_ (immediately after release of version 1.2) the link of the old repository at _Google Code_ is no longer mentioned on the app's about screen.
