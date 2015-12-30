@@ -8,4 +8,4 @@
 
 <br>
 
-Version 1.2 of _ChBoSync_ is to be released sometime in 2016.
+Version 1.2 of _ChBoSync_ was released on the 30th December 2015.
