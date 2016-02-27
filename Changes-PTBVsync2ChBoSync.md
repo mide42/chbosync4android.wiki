@@ -24,4 +24,8 @@ The following is a list of modification made in the source of the _[PTBV SyncML 
 
   * Several tiny improvements in the source code (e.g., improving formatting).
 
+<br><br>
+
+[List of all versions / changelog](Versions-Published-%28Changelog%29) 
+
 
