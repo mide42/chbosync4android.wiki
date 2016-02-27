@@ -9,7 +9,7 @@ In the following table the versions of _ChBoSync_ published in Google's app stor
 
 <br><br>
 
-The tag in the SVN Repository mentioned in this table represents the snapshot/state of the app's source code which was used to create the build which was uploaded to the app store. For all tags see click on [_"Releases"_](https://github.com/mide42/chbosync4android/releases) in the Git repository.
+The tag in the SVN Repository mentioned in this table represents the snapshot/state of the app's source code which was used to create the build which was uploaded to the app store. For all tags click on [_"Releases"_](https://github.com/mide42/chbosync4android/releases) in the Git repository.
  
 In column _VersionCode_ the integer used as value for the attribute _"android:versionCode"_ in the app's manifest file is stated.
 
