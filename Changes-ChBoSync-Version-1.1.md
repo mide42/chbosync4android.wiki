@@ -10,3 +10,7 @@
 <br>
 
 Version 1.1 of _ChBoSync_ was released on the 18th of April 2015.
+
+<br><br>
+
+[List of all versions / changelog](Versions-Published-%28Changelog%29)
