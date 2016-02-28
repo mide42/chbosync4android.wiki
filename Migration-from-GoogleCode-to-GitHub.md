@@ -6,3 +6,10 @@ This tool copies the Wiki pages to a separate branch rather than to the Wiki of 
 The former URL at _Google Code_ was the following one: https://code.google.com/p/chbosync4android
 
 As of _Commit ID 61fc56403be2a1a453e7d112b8d6e708044b73c8_ (immediately after release of version 1.2) the link of the old repository at _Google Code_ is no longer mentioned on the app's about screen.
+
+<br><br>
+
+During the project's migration from _Google Code_ to this GitHub repository, also the Wiki pages (but not the images) were copied to a Git branch named _"wiki"_: https://github.com/mide42/chbosync4android/tree/wiki
+
+List of old Wiki pages: https://code.google.com/p/chbosync4android/w/list
+
