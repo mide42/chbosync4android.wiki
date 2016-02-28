@@ -2,9 +2,11 @@
 
 <br>
 
-Please see (also) the Wiki of the old project on _Google Code_: https://code.google.com/p/chbosync4android/w/list
+**Important pages in this Wiki:**
 
-**Warning:** This old Wiki will not be updated anymore and will be switched off in January 2016.
+ * On [_this wiki page_](https://github.com/mide42/chbosync4android/wiki/Screenshots) you'll find some **screenshots**.
 
+ * See [_this wiki page_](https://github.com/mide42/chbosync4android/wiki/Contact-Info) on how to **contact the developers** of _ChBoSync_.
 
-During the project's migration from _Google Code_ to this GitHub repository the Wiki was copied to a Git branch titled _"wiki"_ (but the images were not copied): https://github.com/mide42/chbosync4android/tree/wiki
+ * The **changelog** (list of all versions) can be found on [_this wiki page_](https://github.com/mide42/chbosync4android/wiki/Versions-Published-%28Changelog%29). 
+
