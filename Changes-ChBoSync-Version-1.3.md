@@ -12,7 +12,7 @@
 
 <br>
 
-Version 1.3 of _ChBoSync_ was released on the ?? March 2016.
+Version 1.3 of _ChBoSync_ was released on the 1st March 2016.
 
 
 <br><br>
