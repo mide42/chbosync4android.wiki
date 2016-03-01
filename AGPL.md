@@ -15,7 +15,7 @@ For more information on the _AGPL_ (including the full text) see the following l
 ---
 
 
-**Disclaimer:** The following explanation of the _AGPL_ is for informal purposes only, i.e. it should be seen as a basic overview and is _NOT_ legally binding. For details please read the text of the original license.
+**Disclaimer:** The following explanation of the _AGPL_ is for **informal purposes only**, i.e. it should be seen as a basic overview and is _NOT_ legally binding. For details please read the text of the original license.
 
 The _AGPL_ can be considered as an extension of the _"GNU Public License (GPL)"_. The special feature of the _AGPL_ is that is also considers the case when the covered software is not directly distributed to the end users, but offered as a service over a network (e.g. as web-application over the internet). When the software is under the _GPL_, then the service provider (licensee) could alter the software without releasing the source code. In contrast to this, the _AGPL_ demands that the source code of the software has also to be released also in this case (section 13).
 
@@ -27,4 +27,4 @@ To comply with the _AGPL_ the source code of _ChBoSync_ is made available with t
 ---
 
 
-Article that says distributing GPL software via the Android app store is okay: http://www.zdnet.com/blog/networking/android-vs-iphone-the-gpl-question/535
+Article published in January 2011 that says distributing GPL software via the Android app store is okay: http://www.zdnet.com/blog/networking/android-vs-iphone-the-gpl-question/535
