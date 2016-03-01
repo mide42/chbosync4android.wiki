@@ -1,4 +1,4 @@
-# Changelog: Changes for version 1.2 of _ChBoSync_ (Future Version)
+# Changelog: Changes for version 1.2 of _ChBoSync_
 
 
 * Special icons for displays with a pixel density higher than 160 DPIs, to prevent that the app's icon becomes *"blurry"* on such displays.
