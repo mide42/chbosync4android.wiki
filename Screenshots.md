@@ -15,4 +15,4 @@ On this page you'll find some screenshots showing _ChBoSync_.
 
 <br>
 
-[Click here for further screenshot showing option *"Download only"* on settings screen](https://raw.githubusercontent.com/wiki/mide42/chbosync4android/images/Settings_Tab1_OptionDownloadOnly.png)
+[Click here](https://raw.githubusercontent.com/wiki/mide42/chbosync4android/images/Settings_Tab1_OptionDownloadOnly.png) for a further screenshot showing option *"Download only"* the on settings screen.
