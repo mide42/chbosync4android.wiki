@@ -14,10 +14,10 @@ For more information on _Horde_ you can refer to:
   * Horde Syncing mailing list: http://lists.horde.org/mailman/listinfo/sync (_[Posting](http://lists.horde.org/archives/sync/Week-of-Mon-20141215/003196.html)_ on this list announcing _ChBoSync_).
 
 
-_ChBoSync_ did _NOT_ alter the source code of _Horde_. We mention _Horde_ in this Wiki because _ChBoSync_ was only tested with Horde's _[SyncML](SyncML)_ service so far.
+_ChBoSync_ did _NOT_ alter the source code of _Horde_. We mention _Horde_ in this Wiki because _ChBoSync_ was only tested with Horde's _[[SyncML]]_ service so far (i.e. Horde acting as _[[SyncML]]_ server).
 
 The developers of _ChBoSync_ are _NOT_ related to the authors of _Horde_.
 
 ## Trouble Shooting ##
 
-When _ChBoSync_ shows the error message _"Invalid URL"_ during login, then make sure that the module for SyncML support is installed on your Horde server.
+When _ChBoSync_ shows the error message _"Invalid URL"_ during login, then make sure that the module for _[[SyncML]]_ support is installed on your Horde server.
