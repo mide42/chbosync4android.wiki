@@ -9,7 +9,13 @@ On this page you'll find some screenshots showing _ChBoSync_.
 
 ## Settings Screen
 
+First tab "Sync":
+
 ![Screenshot settings screen 1](images/SettingsTab1.png)
+
+<br><br>
+
+Second tab "Advanced":
 
 ![Screenshot settings screen 2](images/SettingsTab2.png)
 
