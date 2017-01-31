@@ -5,7 +5,7 @@ The source code of _ChBoSync_ is provided as Eclipse project in the GIT reposito
 For the following description it is assumed that you have an installation of Eclipse with the _"Android Developer Tools (ADT)"_, which can be obtained at the following URL: http://developer.android.com/sdk/index.html
 
 
-  * Clone the GitHub repository with the following URL: https://github.com/mide42/chbosync4android.git
+  * Clone the GitHub repository with the following URL (for this you can use the [eGit plugin for Eclipse](http://www.eclipse.org/egit/)): https://github.com/mide42/chbosync4android.git
 
   * In Eclipse/ADT choose _"Import ..."_ in menu _"File"_.
 
