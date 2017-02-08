@@ -1,0 +1,3 @@
+_ChBoSync_ does read confidential data on your Android device, namely contacts (address book), calendar entries and notes stored in [[OI-Notepad]]. This is needed to send this data to the [[SyncML]] server configured in the app. The data read from your device is only send to this [[SyncML]] server and not to other servers.
+
+_ChBoSync_ can also alter this confidential data, namely to save changes received from the [[SyncML]] server.
