@@ -14,6 +14,6 @@ _Simple DHCP Query_ is a free Android app for reading out the information receiv
 
 This app records how long your Android device needs for booting.
 
-  * App on Google Play: https://github.com/mide42/chbosync4android/wiki/Other-Apps
+  * App on Google Play: https://play.google.com/store/apps/details?id=de.mide.bootanduptime
 
   * App's homepage: https://androappboottime.wordpress.com/
