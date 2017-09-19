@@ -1,4 +1,4 @@
-In the following table the versions of _ChBoSync_ published in Google's app store are listed:
+In the following table the versions of _ChBoSync_ published on Google's app store _Google Play_ are listed:
 
 | **Version** | **Date**      | **Tag in Git Repository** | **Changelog** | **VersionCode** |
 |:------------|:--------------|:--------------------------|:--------------|:----------------|
