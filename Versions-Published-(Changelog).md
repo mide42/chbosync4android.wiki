@@ -6,7 +6,7 @@ In the following table the versions of _ChBoSync_ published on Google's app stor
 | 1.1         | 18 Apr 2015   | [_2015-04-18\_Version\_1.1_](https://github.com/mide42/chbosync4android/releases/tag/2015-04-18_Version_1.1)                        | [Click here](Changes-ChBoSync-Version-1.1) | 4               |
 | 1.2         | 30 Dec 2015   | [_2015-12-30\_Version_1.2_](https://github.com/mide42/chbosync4android/releases/tag/2015-12-30_Version_1.2)         | [Click here](Changes-ChBoSync-Version-1.2)  | 8              |
 | 1.3         | 01 March 2016    | [_2016-03-01\_Version_1.3_](https://github.com/mide42/chbosync4android/releases/tag/2016-03-01_Version_1.3) | [Click here](Changes-ChBoSync-Version-1.3)  | 11 |
-| 1.4         | 23 Sept 2017 |                                             | ...           | 12              | 
+| 1.4         | 23 Sept 2017 | [_2017-09-23\_Version_1.4_](https://github.com/mide42/chbosync4android/releases/tag/2017-09-23_Version_1.4)                                            | ...           | 12              | 
 | ...         | ...          | ...                        | ...           | ...             |                       
 
 <br><br>
