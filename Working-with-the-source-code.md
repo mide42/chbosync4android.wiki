@@ -1,6 +1,6 @@
 # Using the Eclipse project
 
-The source code of _ChBoSync_ is provided as Eclipse project in the GIT repository of this project.
+The source code of _ChBoSync_ up to and including version 1.4 is provided as [Eclipse project](https://github.com/mide42/chbosync4android/tree/master/ChBoSync_EclipseProject) (after the release of version 1.4 the source code was migrated to a [project for Android Studio](https://github.com/mide42/chbosync4android/tree/master/ChBoSync_AndroidStudioProject), which in the meanwhile became the official IDE for Android development).
 
 For the following description it is assumed that you have an installation of Eclipse with the _"Android Developer Tools (ADT)"_, which can be obtained at the following URL: http://developer.android.com/sdk/index.html
 
