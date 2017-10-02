@@ -9,7 +9,7 @@ In the following table the versions of _ChBoSync_ published on Google's app stor
 | 1.4         | 23 September 2017 | [_2017-09-23\_Version_1.4_](https://github.com/mide42/chbosync4android/releases/tag/2017-09-23_Version_1.4)                                            | [Click here](Changes-ChBoSync-Version-1.4) | 12              | 
 | ...         | ...          | ...                        | ...           | ...             |                       
 
-<br><br>
+<br>
 
 The tag in the SVN Repository mentioned in this table represents the snapshot/state of the app's source code which was used to create the build which was uploaded to the app store. For all tags click on [_"Releases"_](https://github.com/mide42/chbosync4android/releases) in the Git repository.
  
