@@ -51,4 +51,4 @@ If there is more than just one notebook, then _ChBoSync_ seems to sync only the 
 ## Encrypted notes
 
 _OI Notepad_ can encrypt individual notes if the companion app  [_OI Safe_](https://play.google.com/store/apps/details?id=org.openintents.safe) is also installed on the device. 
-However, syncing of encrypted notes is not supported by _ChBoSync_ so far.
+However, syncing of encrypted notes is not supported by _ChBoSync_.
