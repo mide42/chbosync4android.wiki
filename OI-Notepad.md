@@ -20,6 +20,8 @@ The app can also be obtained via [_F-Droid_](https://f-droid.org), which is an a
 
 _F-Droid_ has its own app store client app for the installation of apps, but you can also download the installation files (APK files) using the web frontend.
      
+_ChBoSync_ version 1.4 was successfully tested with _OI Notepad_ 1.5.4.
+
 <br>
 
 ## Known Limitations
