@@ -44,7 +44,7 @@ The data exchange between _ChBoSync_ and _OI Notepad_ is realized using a so cal
 
 ## Syncing notes with a Horde server
 
-When using a [_Horde Groupware Server_](Horde) then you can have several notebooks. 
+When using a [_Horde Groupware Server_](Horde), then you can have several notebooks. 
 If there is more than just one notebook, then _ChBoSync_ seems to sync only the _first_ notebook, whereas _"first"_ means the first notebook according to the alphabetical order (i.e. the notebook that is the upper-most one in the list of notebooks on the left side of the WebUI).
 <br>
 
