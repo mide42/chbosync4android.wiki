@@ -16,4 +16,4 @@ This app records how long your Android device needs for booting.
 
   * App on Google Play: https://play.google.com/store/apps/details?id=de.mide.bootanduptime
 
-  * App's homepage: https://androappboottime.wordpress.com/
+  * App's homepage: http://bit.ly/2I5YzLI
