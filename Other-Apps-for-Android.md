@@ -7,7 +7,7 @@ _Simple DHCP Query_ is a free Android app for reading out the information receiv
 
   * App on Google Play: https://play.google.com/store/apps/details?id=de.mide.simpledhcpinfo
 
-  * App's homepage: https://sites.google.com/site/mdandroapps/
+  * App's homepage: http://bit.ly/2oYFjrs
 
 
 ## Boot Times
